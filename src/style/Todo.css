@@ -1,0 +1,29 @@
+.hero{
+    display: flex;
+    background-color:lightcoral;
+    color:blanchedalmond;
+    justify-content:center;
+    align-items:center;
+    height:75px;
+    font-size:xx-large;
+    font-weight: bolder;
+}
+.maincontainer{
+    display:flex;
+    background-color: white;
+    flex-direction: column;
+}
+.row{
+    justify-content: center;
+    display: flex;
+    background-color: white;
+    
+    
+    
+}
+.item
+{
+    padding:5px;
+    background-color: white;
+    justify-content:flex-start;
+}
